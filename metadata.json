@@ -1,0 +1,6 @@
+{
+  "name": "Happy Scoop Ice Cream",
+  "description": "เว็บไซต์ร้านไอศกรีม Happy Scoop Ice Cream ความสุข...ที่ละลายในทุกคำ อร่อย สดชื่น ราคาสบายกระเป๋า โดย นายนัธวัฒน์ เพ็งแจ่ม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
